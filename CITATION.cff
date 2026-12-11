@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "TFRS: Trust-Feasible Relay Selection simulator"
+version: 1.0.0
+date-released: 2026-12-11
+license: MIT
+authors:
+  - family-names: Ekwe
+    given-names: Stephen O.
+    affiliation: University of Cape Town
+    orcid: "https://orcid.org/0000-0002-2959-9075"
+  - family-names: Mwangama
+    given-names: Joyce B.
+    affiliation: University of Cape Town
+    orcid: "https://orcid.org/0000-0001-5756-282X"
+repository-code: "https://github.com/soekwe/TFRS"
+preferred-citation:
+  type: article
+  title: "Trust-Feasible Relay Selection: Trust as an Admission Condition for UE-to-Network Relaying in Dense NR Sidelink IoT Networks"
+  authors:
+    - family-names: Ekwe
+      given-names: Stephen O.
+    - family-names: Mwangama
+      given-names: Joyce B.
+  journal: "Telecom"
+  publisher:
+    name: MDPI
+  year: 2026

@@ -1,0 +1,8 @@
+DeviceType,PopulationProbability,PacketBits,MinimumRate_bps,LatencyRequirement_ms,BatteryCapacity_Wh,MaxTransmitPower_W,BasePower_W
+sensor,0.25,8000,50000,100,4,0.1,0.02
+actuator,0.15,8000,1000000,10,6,0.2,0.035
+computeNode,0.15,64000,500000,30,12,0.25,0.12
+environmentalMonitor,0.2,12000,20000,500,8,0.1,0.025
+wearable,0.15,32000,200000,50,5,0.12,0.04
+AR_VR_device,0.05,64000,5000000,20,18,0.25,0.18
+autonomous_vehicle,0.05,32000,4000000,10,80,0.3,0.25
