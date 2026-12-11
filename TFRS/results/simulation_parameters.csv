@@ -1,0 +1,36 @@
+Parameter,Value
+Carrier frequency [GHz],5.9
+Cell size [m],300
+Total bandwidth [MHz],100
+Sidelink pool [MHz],20
+RB width [kHz],666.666666666667
+Sidelink reuse tile [m],60
+Indoor fraction,0.4
+O2I wall loss at f_c [dB],13.3797932894173
+Relay max Uu path loss [dB],110
+PC5 range [m],30
+Max community size,5
+Admission threshold,0.7
+Beta prior strength kappa,4
+ACK discount gamma,0.8
+Pooling share lambda,0.5
+Exploration floor q_safe,0.5
+Exploring classes D_req >= [ms],50
+TFRS self-interested gain,1.05
+Delay-tolerant class D_req >= [ms],50
+Baseline gain,1.1
+Required relay lifetime [h],10
+Epochs,8
+Behaviour-change epoch,3
+Feature lag [epochs],4
+Population,60
+Generations,60
+Scenarios per N,20
+Uu IoT at full load [dB],6
+Sidelink IoT at full load [dB],6
+Max spectral efficiency [bit/s/Hz],7.4
+Feature noise scale,3
+Coverage tolerance (max mean capped deficit),0.15
+Latency objective quantile,0.9
+gNB height [m],10
+Device height [m],1.5
